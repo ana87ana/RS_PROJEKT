@@ -1,9 +1,11 @@
 from pydantic import BaseModel
 from ..filmovi import Film
-class Kino(BaseModel):
-    naziv: str
+class NovoKino(BaseModel): 
+    naziv: str 
     id_grad: int
-    filmovi: list[Film]
+    
+class Kino(NovoKino): 
+    id: int
     
 class Dvorana(BaseModel):
     naziv: str

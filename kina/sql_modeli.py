@@ -8,5 +8,4 @@ class Kino(Base):
 
     id = Column(Integer, primary_key=True, index=True)
     naziv = Column(String, index=True)
-    količina_dvorana = Column(Integer)
     id_grad = Column(Integer, index=True)  
