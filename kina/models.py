@@ -1,22 +1,37 @@
 from pydantic import BaseModel
-from ..filmovi import Film
+from pydantic import BaseModel
+from typing import List
+
 class NovoKino(BaseModel): 
     naziv: str 
     id_grad: int
     
 class Kino(NovoKino): 
     id: int
-    
-class Dvorana(BaseModel):
-    naziv: str
-    sjedala: list[str]
-    
-class Projekcija(BaseModel):
-    id: int
-    film_id: int
-    kino_id: int
-    dvorana_id: int
-    vrijeme: str 
-    zauzeta_sjedala: list[str]
 
-    
+    class Config:
+        orm_mode = True
+
+class NovaDvorana(BaseModel):
+    naziv: str
+    sjedala: List[str]
+
+class Dvorana(NovaDvorana):
+    id: int
+    kino_id: int
+
+    class Config:
+        orm_mode = True
+
+class NovaProjekcija(BaseModel):
+    film_id: int
+    dvorana_id: int
+    vrijeme: str
+
+class Projekcija(NovaProjekcija):
+    id: int
+    kino_id: int
+    zauzeta_sjedala: List[str]
+
+    class Config:
+        orm_mode = True
