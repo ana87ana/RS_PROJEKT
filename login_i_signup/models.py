@@ -1,12 +1,15 @@
-from rezervacije import Rezervacija
 from pydantic import BaseModel
 from typing import Optional
 
-class NoviKorisnik(BaseModel):
+class LoginKorisnik(BaseModel):
+    username: str
+    password: str
+class NoviKorisnik(LoginKorisnik):
+    email: str
+class Korisnik(BaseModel):
+    id: int
     username: str
     email: str
-    password : str
-    id_grad: Optional[int]
+    grad_id: Optional[int]
     
-class Korisnik(NoviKorisnik):
-    id: int
+    model_config = { "from_attributes": True }
