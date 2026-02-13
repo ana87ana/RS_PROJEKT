@@ -2,7 +2,7 @@ from fastapi import FastAPI, HTTPException, Depends
 from sqlalchemy.orm import Session
 
 from database import SessionLocal, engine
-from sql_modeli import Base, Grad
+from sql_modeli import Base, Grad as GradModel
 from models import Grad, NoviGrad
 from crud import stvori_grad, dohvati_grad, dohvati_sve_gradove
 
@@ -32,8 +32,28 @@ def jedan_grad(grad_id: int, db: Session = Depends(get_db)):
 
 @app.post("/gradovi", response_model=Grad)
 def novi_grad(grad: NoviGrad, db: Session = Depends(get_db)):
-    postoji = db.query(Grad).filter(Grad.naziv == grad.naziv).first()
+    postoji = db.query(GradModel).filter(GradModel.naziv == grad.naziv).first()
     if postoji:
         raise HTTPException(status_code=400, detail="Grad već postoji")
 
     return stvori_grad(db, grad.naziv)
+
+@app.on_event("startup")
+def podatci():
+    db = SessionLocal()
+    if db.query(GradModel).count() == 0:
+        db.add_all([
+            GradModel(naziv="Zagreb"),
+            GradModel(naziv="Split"),
+            GradModel(naziv="Rijeka"),
+            GradModel(naziv="Pula"),
+            GradModel(naziv="Osijek"),
+            GradModel(naziv="Dubrovnik"),
+            GradModel(naziv="Varaždin"),
+            GradModel(naziv="Gospić"),
+            GradModel(naziv="Zadar"),
+            GradModel(naziv="Šibenik")
+        ])
+        db.commit()
+    db.close()
+

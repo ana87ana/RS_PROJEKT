@@ -5,4 +5,6 @@ class NoviGrad(BaseModel):
     
 class Grad(NoviGrad):
     id: int
+    
+    model_config = { "from_attributes": True }
         
