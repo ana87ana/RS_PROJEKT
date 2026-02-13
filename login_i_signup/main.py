@@ -52,3 +52,16 @@ def promjeni_grad(korisnik_id: int, grad_id: int, db: Session = Depends(get_db))
     db.refresh(korisnik) 
     
     return korisnik
+
+@app.get("/korisnici/{id}")
+def get_user(id: int, db: Session = Depends(get_db)):
+    user = db.query(User).filter(User.id == id).first()
+    if not user:
+        raise HTTPException(status_code=404, detail="Korisnik ne postoji")
+    return {
+        "id": user.id,
+        "username": user.username,
+        "email": user.email,
+        "grad_id": user.grad_id
+    }
+

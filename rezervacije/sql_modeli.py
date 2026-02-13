@@ -10,7 +10,7 @@ class Rezervacija(Base):
     id = Column(Integer, primary_key=True, index=True)
     korisnik_id = Column(Integer, index=True)
     projekcija_id = Column(Integer, index=True)
-    sjedala = Column(Text)  # JSON list
+    sjedala = Column(Text)
 
     def set_sjedala(self, lista):
         self.sjedala = json.dumps(lista)
