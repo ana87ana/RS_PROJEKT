@@ -1,0 +1,54 @@
+services:
+  login:
+    build: ./login_i_signup
+    container_name: login_i_signup
+    ports:
+      - "8001:8001"
+    networks:
+      - kinophile
+    volumes:
+      - ./login_i_signup/data:/app/data
+
+  gradovi:
+    build: ./gradovi
+    container_name: gradovi
+    ports:
+      - "8002:8002"
+    networks:
+      - kinophile
+    volumes:
+      - ./gradovi/data:/app/data
+
+  filmovi:
+    build: ./filmovi
+    container_name: filmovi
+    ports:
+      - "8003:8003"
+    networks:
+      - kinophile
+    volumes:
+      - ./filmovi/data:/app/data
+
+  kina:
+    build: ./kina
+    container_name: kina
+    ports:
+      - "8004:8004"
+    networks:
+      - kinophile
+    volumes:
+      - ./kina/data:/app/data
+
+  rezervacije:
+    build: ./rezervacije
+    container_name: rezervacije
+    ports:
+      - "8005:8005"
+    networks:
+      - kinophile
+    volumes:
+      - ./rezervacije/data:/app/data
+
+networks:
+  kinophile:
+    driver: bridge

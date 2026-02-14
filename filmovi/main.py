@@ -59,192 +59,219 @@ def podatci():
     db = SessionLocal()
     if db.query(FilmModel).count() == 0:
         db.add_all([
-    FilmModel(
-        ime="Dune: Part Two",
-        vrijeme_trajanja=166,
-        žanr="Sci-Fi",
-        poster="https://upload.wikimedia.org/wikipedia/en/5/5a/Dune_Part_Two_poster.jpg",
-        direktor="Denis Villeneuve",
-        glumci=json.dumps(["Timothée Chalamet", "Zendaya", "Rebecca Ferguson"]),
-        kratki_sadrzaj="Paul Atreides unites with the Fremen to wage war on House Harkonnen.",
-        dobna_granica=13
-    ),
 
-    FilmModel(
-        ime="Inside Out 2",
-        vrijeme_trajanja=100,
-        žanr="Animation",
-        poster="https://upload.wikimedia.org/wikipedia/en/f/f7/Inside_Out_2_poster.jpg",
-        direktor="Kelsey Mann",
-        glumci=json.dumps(["Amy Poehler", "Maya Hawke"]),
-        kratki_sadrzaj="Riley faces new emotions as she enters her teenage years.",
-        dobna_granica=7
-    ),
+            FilmModel(
+                ime="Captain America: Brave New World",
+                vrijeme_trajanja=130,
+                žanr="Action",
+                poster="https://image.tmdb.org/t/p/w1280/iZeDBrKPB3OHu2ewJrq1SGG3qEh.jpg",
+                direktor="Julius Onah",
+                glumci=json.dumps(["Anthony Mackie", "Harrison Ford"]),
+                kratki_sadrzaj="Sam Wilson takes up the mantle of Captain America.",
+                dobna_granica=13
+            ),
 
-    FilmModel(
-        ime="Deadpool & Wolverine",
-        vrijeme_trajanja=128,
-        žanr="Action",
-        poster="https://upload.wikimedia.org/wikipedia/en/4/4c/Deadpool_%26_Wolverine_poster.jpg",
-        direktor="Shawn Levy",
-        glumci=json.dumps(["Ryan Reynolds", "Hugh Jackman"]),
-        kratki_sadrzaj="Deadpool teams up with Wolverine in a chaotic multiverse adventure.",
-        dobna_granica=16
-    ),
+            FilmModel(
+                ime="Thunderbolts",
+                vrijeme_trajanja=140,
+                žanr="Action",
+                poster="https://image.tmdb.org/t/p/w500/m9EtP1Yrzv6v7dMaC9mRaGhd1um.jpg",
+                direktor="Jake Schreier",
+                glumci=json.dumps(["Florence Pugh", "Sebastian Stan"]),
+                kratki_sadrzaj="A team of antiheroes embark on covert missions.",
+                dobna_granica=13
+            ),
 
-    FilmModel(
-        ime="Gladiator II",
-        vrijeme_trajanja=154,
-        žanr="Historical Drama",
-        poster="https://upload.wikimedia.org/wikipedia/en/5/5a/Gladiator_II_poster.jpg",
-        direktor="Ridley Scott",
-        glumci=json.dumps(["Paul Mescal", "Pedro Pascal", "Denzel Washington"]),
-        kratki_sadrzaj="A new warrior rises in the Roman Empire.",
-        dobna_granica=16
-    ),
+            FilmModel(
+                ime="Superman",
+                vrijeme_trajanja=150,
+                žanr="Action",
+                poster="https://image.tmdb.org/t/p/w1280/bgLY3aTdDehfWGn5ByWFH3qYNkD.jpg",
+                direktor="James Gunn",
+                glumci=json.dumps(["David Corenswet", "Rachel Brosnahan"]),
+                kratki_sadrzaj="Clark Kent balances Kryptonian heritage and humanity.",
+                dobna_granica=13
+            ),
 
-    FilmModel(
-        ime="Moana 2",
-        vrijeme_trajanja=112,
-        žanr="Animation",
-        poster="https://upload.wikimedia.org/wikipedia/en/7/73/Moana_2_poster.jpg",
-        direktor="David Derrick Jr.",
-        glumci=json.dumps(["Auli'i Cravalho", "Dwayne Johnson"]),
-        kratki_sadrzaj="Moana sets sail on a new oceanic adventure.",
-        dobna_granica=7
-    ),
+            FilmModel(
+                ime="Fantastic Four",
+                vrijeme_trajanja=140,
+                žanr="Sci-Fi",
+                poster="https://image.tmdb.org/t/p/w1280/mlvKFYh8vJHigvsgRtO6LilZcwW.jpg",
+                direktor="Matt Shakman",
+                glumci=json.dumps(["Pedro Pascal", "Vanessa Kirby"]),
+                kratki_sadrzaj="Marvel's first family joins the MCU.",
+                dobna_granica=13
+            ),
 
-    FilmModel(
-        ime="Joker: Folie à Deux",
-        vrijeme_trajanja=138,
-        žanr="Drama",
-        poster="https://upload.wikimedia.org/wikipedia/en/2/2a/Joker_Folie_%C3%A0_Deux_poster.jpg",
-        direktor="Todd Phillips",
-        glumci=json.dumps(["Joaquin Phoenix", "Lady Gaga"]),
-        kratki_sadrzaj="Arthur Fleck forms a dangerous bond inside Arkham Asylum.",
-        dobna_granica=18
-    ),
+            FilmModel(
+                ime="Avatar 3",
+                vrijeme_trajanja=190,
+                žanr="Sci-Fi",
+                poster="https://image.tmdb.org/t/p/w1280/mh7SFa7NJZOkwEea2M4tYun4k4p.jpg",
+                direktor="James Cameron",
+                glumci=json.dumps(["Sam Worthington", "Zoe Saldana"]),
+                kratki_sadrzaj="The story of Pandora continues.",
+                dobna_granica=13
+            ),
 
-    FilmModel(
-        ime="Kung Fu Panda 4",
-        vrijeme_trajanja=94,
-        žanr="Animation",
-        poster="https://upload.wikimedia.org/wikipedia/en/7/7f/Kung_Fu_Panda_4_poster.jpg",
-        direktor="Mike Mitchell",
-        glumci=json.dumps(["Jack Black", "Awkwafina"]),
-        kratki_sadrzaj="Po trains a new Dragon Warrior.",
-        dobna_granica=7
-    ),
+            FilmModel(
+                ime="Mission: Impossible 8",
+                vrijeme_trajanja=160,
+                žanr="Action",
+                poster="https://image.tmdb.org/t/p/w1280/4MSDlIo74Xx0ZXOt0L5wea39Zaq.jpg",
+                direktor="Christopher McQuarrie",
+                glumci=json.dumps(["Tom Cruise"]),
+                kratki_sadrzaj="Ethan Hunt faces his most dangerous mission yet.",
+                dobna_granica=13
+            ),
 
-    FilmModel(
-        ime="Venom: The Last Dance",
-        vrijeme_trajanja=109,
-        žanr="Action",
-        poster="https://upload.wikimedia.org/wikipedia/en/8/8c/Venom_The_Last_Dance_poster.jpg",
-        direktor="Kelly Marcel",
-        glumci=json.dumps(["Tom Hardy"]),
-        kratki_sadrzaj="Eddie Brock and Venom face their final battle.",
-        dobna_granica=13
-    ),
+            FilmModel(
+                ime="Jurassic World 4",
+                vrijeme_trajanja=145,
+                žanr="Adventure",
+                poster="https://image.tmdb.org/t/p/w1280/p9TxcK2auGdcJ5Z2jLHhbfFobj4.jpg",
+                direktor="Gareth Edwards",
+                glumci=json.dumps(["Scarlett Johansson"]),
+                kratki_sadrzaj="A new era of dinosaurs begins.",
+                dobna_granica=13
+            ),
 
-    FilmModel(
-        ime="Sonic the Hedgehog 3",
-        vrijeme_trajanja=118,
-        žanr="Adventure",
-        poster="https://upload.wikimedia.org/wikipedia/en/5/5c/Sonic_the_Hedgehog_3_poster.jpg",
-        direktor="Jeff Fowler",
-        glumci=json.dumps(["Ben Schwartz", "Idris Elba", "Jim Carrey"]),
-        kratki_sadrzaj="Sonic faces a powerful new enemy.",
-        dobna_granica=7
-    ),
+            FilmModel(
+                ime="Blade",
+                vrijeme_trajanja=135,
+                žanr="Action",
+                poster="https://image.tmdb.org/t/p/w1280/qctzZ0LmG88k2DGqNMFTUW2wXo2.jpg",
+                direktor="Yann Demange",
+                glumci=json.dumps(["Mahershala Ali"]),
+                kratki_sadrzaj="The vampire hunter enters the MCU.",
+                dobna_granica=16
+            ),
 
-    FilmModel(
-        ime="Wicked",
-        vrijeme_trajanja=150,
-        žanr="Musical",
-        poster="https://upload.wikimedia.org/wikipedia/en/3/3c/Wicked_%282024_film%29_poster.png",
-        direktor="Jon M. Chu",
-        glumci=json.dumps(["Ariana Grande", "Cynthia Erivo"]),
-        kratki_sadrzaj="The untold story of the witches of Oz.",
-        dobna_granica=7
-    ),
+            FilmModel(
+                ime="Tron: Ares",
+                vrijeme_trajanja=130,
+                žanr="Sci-Fi",
+                poster="https://image.tmdb.org/t/p/w1280/chpWmskl3aKm1aTZqUHRCtviwPy.jpg",
+                direktor="Joachim Rønning",
+                glumci=json.dumps(["Jared Leto"]),
+                kratki_sadrzaj="A new program enters the real world.",
+                dobna_granica=13
+            ),
 
-    FilmModel(
-        ime="Mission: Impossible – Dead Reckoning Part Two",
-        vrijeme_trajanja=156,
-        žanr="Action",
-        poster="https://upload.wikimedia.org/wikipedia/en/1/1f/Mission_Impossible_%E2%80%93_The_Final_Reckoning_Poster.jpg",
-        direktor="Christopher McQuarrie",
-        glumci=json.dumps(["Tom Cruise", "Hayley Atwell"]),
-        kratki_sadrzaj="Ethan Hunt faces his most dangerous mission yet.",
-        dobna_granica=13
-    ),
+            FilmModel(
+                ime="Snow White",
+                vrijeme_trajanja=110,
+                žanr="Fantasy",
+                poster="https://image.tmdb.org/t/p/w1280/sCZFliVXMVMxt9Vwj27aXjVh3CL.jpg",
+                direktor="Marc Webb",
+                glumci=json.dumps(["Rachel Zegler", "Gal Gadot"]),
+                kratki_sadrzaj="Live-action adaptation of the Disney classic.",
+                dobna_granica=7
+            ),
 
-    FilmModel(
-        ime="Spider-Man: Beyond the Spider-Verse",
-        vrijeme_trajanja=142,
-        žanr="Animation",
-        poster="https://upload.wikimedia.org/wikipedia/en/9/9b/Spider-Man_Beyond_the_Spider-Verse_poster.jpg",
-        direktor="Joaquim Dos Santos",
-        glumci=json.dumps(["Shameik Moore", "Hailee Steinfeld"]),
-        kratki_sadrzaj="Miles Morales continues his multiverse adventure.",
-        dobna_granica=7
-    ),
+            FilmModel(
+                ime="How to Train Your Dragon (Live-Action)",
+                vrijeme_trajanja=125,
+                žanr="Adventure",
+                poster="https://image.tmdb.org/t/p/w1280/eYeFyVj1uq2o41muc9mkxBolsJ3.jpg",
+                direktor="Dean DeBlois",
+                glumci=json.dumps(["Mason Thames"]),
+                kratki_sadrzaj="Live-action remake of the beloved animated film.",
+                dobna_granica=7
+            ),
 
-    FilmModel(
-        ime="The Mandalorian & Grogu",
-        vrijeme_trajanja=140,
-        žanr="Sci-Fi",
-        poster="https://upload.wikimedia.org/wikipedia/en/4/4c/The_Mandalorian_and_Grogu_poster.jpg",
-        direktor="Jon Favreau",
-        glumci=json.dumps(["Pedro Pascal"]),
-        kratki_sadrzaj="Mando and Grogu face a new galactic threat.",
-        dobna_granica=13
-    ),
+            FilmModel(
+                ime="Mickey 17",
+                vrijeme_trajanja=137,
+                žanr="Sci-Fi",
+                poster="https://image.tmdb.org/t/p/w1280/z50xgEUYKUMozj6wmPGGJLrTvDg.jpg",
+                direktor="Bong Joon-ho",
+                glumci=json.dumps(["Robert Pattinson"]),
+                kratki_sadrzaj="A disposable employee is sent on dangerous missions.",
+                dobna_granica=16
+            ),
 
-    FilmModel(
-        ime="Frozen III",
-        vrijeme_trajanja=120,
-        žanr="Animation",
-        poster="https://upload.wikimedia.org/wikipedia/en/3/3f/Frozen_III_poster.jpg",
-        direktor="Chris Buck",
-        glumci=json.dumps(["Idina Menzel", "Kristen Bell"]),
-        kratki_sadrzaj="Elsa and Anna face a new magical mystery.",
-        dobna_granica=7
-    ),
+            FilmModel(
+                ime="Paddington in Peru",
+                vrijeme_trajanja=105,
+                žanr="Family",
+                poster="https://image.tmdb.org/t/p/w1280/vA6S80mttJwVTU06Ykgpl1fKCJr.jpg",
+                direktor="Dougal Wilson",
+                glumci=json.dumps(["Ben Whishaw"]),
+                kratki_sadrzaj="Paddington returns to Peru.",
+                dobna_granica=7
+            ),
 
-    FilmModel(
-        ime="John Wick: Chapter 5",
-        vrijeme_trajanja=155,
-        žanr="Action",
-        poster="https://upload.wikimedia.org/wikipedia/en/7/7a/John_Wick_5_poster.jpg",
-        direktor="Chad Stahelski",
-        glumci=json.dumps(["Keanu Reeves"]),
-        kratki_sadrzaj="John Wick is pulled back into the underworld once more.",
-        dobna_granica=18
-    ),
+            FilmModel(
+                ime="Zootopia 2",
+                vrijeme_trajanja=105,
+                žanr="Animation",
+                poster="https://image.tmdb.org/t/p/w1280/vODtZ3igGMhpcfZIATnA3geKJ4I.jpg",
+                direktor="Jared Bush",
+                glumci=json.dumps(["Ginnifer Goodwin"]),
+                kratki_sadrzaj="Judy and Nick take on a new case.",
+                dobna_granica=7
+            ),
 
-    FilmModel(
-        ime="The Matrix Resurrections",
-        vrijeme_trajanja=148,
-        žanr="Sci-Fi",
-        poster="https://upload.wikimedia.org/wikipedia/en/5/50/The_Matrix_Resurrections_poster.jpg",
-        direktor="Lana Wachowski",
-        glumci=json.dumps(["Keanu Reeves", "Carrie-Anne Moss"]),
-        kratki_sadrzaj="Neo returns to the Matrix to face a new threat.",
-        dobna_granica=16
-    ),
+            FilmModel(
+                ime="Elio",
+                vrijeme_trajanja=100,
+                žanr="Animation",
+                poster="https://image.tmdb.org/t/p/w1280/5PgX1EtczFm13hFYzMHT0HXjCNW.jpg",
+                direktor="Adrian Molina",
+                glumci=json.dumps(["America Ferrera"]),
+                kratki_sadrzaj="A boy becomes Earth's ambassador to aliens.",
+                dobna_granica=7
+            ),
 
-    FilmModel(
-        ime="The Lord of the Rings: The War of the Rohirrim",
-        vrijeme_trajanja=130,
-        žanr="Fantasy",
-        poster="https://upload.wikimedia.org/wikipedia/en/8/8e/The_Lord_of_the_Rings_The_War_of_the_Rohirrim_poster.jpg",
-        direktor="Kenji Kamiyama",
-        glumci=json.dumps(["Brian Cox", "Miranda Otto"]),
-        kratki_sadrzaj="The legendary Helm Hammerhand defends Rohan from invaders.",
-        dobna_granica=13
-    ),
-])
+            FilmModel(
+                ime="The Amateur",
+                vrijeme_trajanja=120,
+                žanr="Thriller",
+                poster="https://image.tmdb.org/t/p/w1280/uHzNztSBzonSatB7uBy0YzyfKk3.jpg",
+                direktor="James Hawes",
+                glumci=json.dumps(["Rami Malek"]),
+                kratki_sadrzaj="A CIA analyst seeks revenge.",
+                dobna_granica=16
+            ),
+
+            FilmModel(
+                ime="Ballerina",
+                vrijeme_trajanja=125,
+                žanr="Action",
+                poster="https://image.tmdb.org/t/p/w1280/4WoWInEPWUjw5oKISbRPfjXVeSR.jpg",
+                direktor="Len Wiseman",
+                glumci=json.dumps(["Ana de Armas"]),
+                kratki_sadrzaj="A John Wick spin-off.",
+                dobna_granica=16
+            ),
+
+            FilmModel(
+                ime="Gladiator 2",
+                vrijeme_trajanja=160,
+                žanr="Action",
+                poster="https://image.tmdb.org/t/p/w1280/o010rnqf6sGfJzMasIKYseCn4k4.jpg",
+                direktor="Ridley Scott",
+                glumci=json.dumps(["Paul Mescal"]),
+                kratki_sadrzaj="The legacy of Maximus continues.",
+                dobna_granica=16
+            ),
+
+            FilmModel(
+                ime="Five Nights at Freddy's 2",
+                vrijeme_trajanja=110,
+                žanr="Horror",
+                poster="https://image.tmdb.org/t/p/w1280/o0wRZ362di7mj6Gu3hTJK84wn13.jpg",
+                direktor="Emma Tammi",
+                glumci=json.dumps(["Josh Hutcherson"]),
+                kratki_sadrzaj="The animatronic nightmare returns.",
+                dobna_granica=16
+            ),
+
+        ])
+
         db.commit()
+
     db.close()
+
