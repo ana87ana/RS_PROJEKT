@@ -9,8 +9,7 @@ class NovoKino(BaseModel):
 class Kino(NovoKino): 
     id: int
 
-    class Config:
-        orm_mode = True
+    model_config = { "from_attributes": True }
 
 class NovaDvorana(BaseModel):
     naziv: str
@@ -20,8 +19,7 @@ class Dvorana(NovaDvorana):
     id: int
     kino_id: int
 
-    class Config:
-        orm_mode = True
+    model_config = { "from_attributes": True }
 
 class NovaProjekcija(BaseModel):
     film_id: int
@@ -33,5 +31,4 @@ class Projekcija(NovaProjekcija):
     kino_id: int
     zauzeta_sjedala: List[str]
 
-    class Config:
-        orm_mode = True
+    model_config = { "from_attributes": True }

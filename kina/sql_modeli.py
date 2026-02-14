@@ -31,7 +31,7 @@ class Projekcija(Base):
     kino_id = Column(Integer, index=True)
     dvorana_id = Column(Integer, index=True)
     vrijeme = Column(String)
-    zauzeta_sjedala = Column(Text)  # JSON list
+    zauzeta_sjedala = Column(Text) 
 
     def set_sjedala(self, lista):
         self.zauzeta_sjedala = json.dumps(lista)
